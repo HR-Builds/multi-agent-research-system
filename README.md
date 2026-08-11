@@ -6,13 +6,6 @@ The project demonstrates the use of **Agentic AI, multi-agent workflows, LLM orc
 
 ---
 
-## 🚀 Live Demo
-
-🔗 **Streamlit App:**
-*Add your deployed Streamlit URL here*
-
----
-
 ## 📌 Features
 
 * 🤖 **Multi-Agent Architecture**
