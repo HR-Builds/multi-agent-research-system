@@ -323,7 +323,7 @@ Through this project, I gained practical experience with:
 
 ## 👨‍💻 Author
 
-**Hassan Rashid**
+**Hassan**
 
 Currently learning:
 
